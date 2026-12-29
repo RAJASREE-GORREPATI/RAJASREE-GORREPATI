@@ -26,11 +26,16 @@
 <img src="https://rajasree-assets.vercel.app/about-me.jpg" alt="Cartoon Rajasree building AI applications" width="100%" />
 </div>
 
+<br/>
+<br/>
+
 <div align="center">
 
 **Software & AI/ML Engineer** — I build LLM/RAG apps, backend services, and data pipelines. 🚀
 
 </div>
+
+<br/>
 
 <table>
 <tr>
