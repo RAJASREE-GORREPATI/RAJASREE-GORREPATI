@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Rajasree%20Gorrepati&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer&descAlignY=58&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Rajasree%20Gorrepati&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%E2%9C%A8%20AI%2FML%20Engineer&descAlignY=57&descSize=21" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2C9CBF&center=true&vCenter=true&width=720&lines=Building+LLM+%26+RAG+applications;Python+%7C+Java+%7C+FastAPI+%7C+Spring+Boot;Data+pipelines+on+Databricks+%26+Azure;Building+in+public+%E2%80%94+one+piece+every+day" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2C9CBF&center=true&vCenter=true&width=740&lines=Building+LLM+%26+RAG+applications+%F0%9F%A4%96;Python+%7C+Java+%7C+FastAPI+%7C+Spring+Boot;Data+pipelines+on+Databricks+%26+Azure+%E2%98%81%EF%B8%8F;Building+in+public+%E2%80%94+one+piece+every+day+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,27&height=4" width="100%" />
 
 ## 👩‍💻 About me
 
@@ -28,13 +28,30 @@
 
 I'm a **Software Engineer & AI/ML Engineer** with 2+ years building Java and Python backend services, data pipelines, and LLM/RAG applications. I've shipped microservices handling **1M+ Kafka messages a day**, RAG systems with **40% fewer hallucinations**, and Databricks pipelines with bronze/silver/gold layers — and right now I'm **building in public, one real project piece every day**.
 
-- 🎓 M.S. in Computer Science — Montclair State University (2025)
-- 🤖 Focus: LLMs, RAG, agentic AI, LangChain / LangGraph, MCP
-- ☁️ Cloud: AWS & Azure · Docker · Kubernetes · CI/CD
-- 🔭 Currently: a new feature shipped daily, live on Vercel
-- 💼 Open to **Software Engineer** and **AI/ML Engineer** roles
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🎯 What I do
+- 🤖 **AI/ML** — LLMs, RAG, agentic AI, LangChain/LangGraph, MCP
+- ⚙️ **Backend** — Python & Java microservices, REST APIs
+- 🌊 **Data** — Databricks, PySpark, ETL, Delta Lake
+- ☁️ **Cloud** — AWS & Azure, Docker, Kubernetes, CI/CD
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 Right now
+- 🔭 Building a new feature **every single day**
+- 🚀 Deploying live demos on Vercel
+- 📚 Deepening agentic AI & MCP skills
+- 💼 Open to **Software / AI-ML Engineer** roles
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,27&height=4" width="100%" />
 
 ## 🔨 Currently building in public
 
@@ -52,7 +69,7 @@ with a stats dashboard and login/signup on the way. One tested piece per day.*
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,27&height=4" width="100%" />
 
 ## 🌟 Selected projects
 
@@ -63,7 +80,24 @@ with a stats dashboard and login/signup on the way. One tested piece per day.*
 | 🛒 **Buy or Wait?** | AI agent advising buy-now vs wait | 🏆 Top 13% — HackerRank Orchestrate hackathon |
 | 🎯 **Product Ranking & Recommendation** | E-commerce recommender | XGBoost ranking · cold-start handling · Recall@K / NDCG@K · FastAPI · PostgreSQL |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,27&height=4" width="100%" />
+
+## 🧭 My journey
+
+```text
+2022 ──▶ Software Development Engineer · Screatives Software Services, Hyderabad
+         Java monolith → Azure microservices · Kafka 1M+ msgs/day · cost ↓30%
+
+2025 ──▶ M.S. Computer Science · Montclair State University 🎓 GPA 3.81
+         Conversational AI research · RAG hallucinations ↓40% · latency ↓35%
+
+2026 ──▶ AI/ML Engineer Intern · Donyati, New Jersey
+         Copilot + Databricks Genie · PySpark pipelines · MLflow · compute ↓20%
+
+Now  ──▶ Building in public 🚀 one tested feature every day, deployed live
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,27&height=4" width="100%" />
 
 ## 🛠️ Tech stack
 
@@ -79,7 +113,7 @@ with a stats dashboard and login/signup on the way. One tested piece per day.*
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,27&height=4" width="100%" />
 
 ## 📊 GitHub activity
 
@@ -102,7 +136,7 @@ with a stats dashboard and login/signup on the way. One tested piece per day.*
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,27&height=4" width="100%" />
 
 ## 🎓 Certifications
 
@@ -116,13 +150,17 @@ with a stats dashboard and login/signup on the way. One tested piece per day.*
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,27&height=4" width="100%" />
 
 <div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 
 ### 💬 Let's build something intelligent
 
 <a href="https://linkedin.com/in/rajasree-gorrepati"><img src="https://img.shields.io/badge/LinkedIn-rajasree--gorrepati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
 
