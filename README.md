@@ -112,13 +112,51 @@ Now  ──▶ Building in public 🚀 one tested feature every day, deployed li
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,js,cpp,spring,fastapi,flask,react,kafka,pytorch,postgres,mysql,mongodb,aws,azure,docker,kubernetes,jenkins,githubactions,terraform,git,linux&perline=12" />
+**💻 Languages**
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,java,js,cpp,html,css" />
 
-**AI & ML** — LLMs · RAG · Agentic AI · LangChain · LangGraph · MCP · Prompt Engineering · MLflow · Claude/OpenAI APIs
-**Data** — Databricks · PySpark · Snowflake · Delta Lake · Pinecone · Neo4j · ETL
-**APIs** — REST · Microservices
+`Python` · `Java` · `SQL` · `JavaScript` · `C++`
+
+<br/>
+
+**⚙️ Backend & APIs**
+
+<img src="https://skillicons.dev/icons?i=spring,fastapi,flask,kafka" />
+
+`Spring Boot` · `FastAPI` · `Flask` · `REST APIs` · `Microservices` · `Kafka`
+
+<br/>
+
+**🎨 Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,vite" />
+
+`React` · `Vite`
+
+<br/>
+
+**🤖 AI & ML**
+
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
+
+`LLMs` · `RAG` · `Agentic AI` · `LangChain` · `LangGraph` · `MCP` · `Prompt Engineering` · `MLflow` · `Claude/OpenAI APIs`
+
+<br/>
+
+**🌊 Data & Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+
+`PostgreSQL` · `MySQL` · `MongoDB` · `Neo4j` · `Snowflake` · `Databricks` · `PySpark` · `Delta Lake` · `Pinecone` · `ETL`
+
+<br/>
+
+**☁️ Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,githubactions,terraform,git,linux" />
+
+`AWS` · `Azure` · `Docker` · `Kubernetes` · `Jenkins` · `GitHub Actions` · `Terraform` · `CI/CD`
 
 </div>
 
