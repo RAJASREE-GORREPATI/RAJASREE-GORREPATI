@@ -26,7 +26,11 @@
 <img src="https://rajasree-assets.vercel.app/about-me.jpg" alt="Cartoon Rajasree building AI applications" width="100%" />
 </div>
 
-I'm a **Software Engineer & AI/ML Engineer** with 2+ years building Java and Python backend services, data pipelines, and LLM/RAG applications. I've shipped microservices handling **1M+ Kafka messages a day**, RAG systems with **40% fewer hallucinations**, and Databricks pipelines with bronze/silver/gold layers — and right now I'm **building in public, one real project piece every day**.
+<div align="center">
+
+**Software & AI/ML Engineer** — I build LLM/RAG apps, backend services, and data pipelines. 🚀
+
+</div>
 
 <table>
 <tr>
