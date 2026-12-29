@@ -1,52 +1,117 @@
-# Hi, I'm Rajasree Gorrepati 👋
+<div align="center">
 
-**Software Engineer & AI/ML Engineer** based in New Jersey 🇺🇸
-M.S. in Computer Science, Montclair State University (GPA 3.81)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Rajasree%20Gorrepati&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer&descAlignY=58&descSize=20" width="100%" />
 
-I build backend services, data pipelines, and LLM/RAG applications — 2+ years across Java and Python microservices, Databricks data engineering, and agentic AI. Right now I'm building in public: one real project piece every day.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2C9CBF&center=true&vCenter=true&width=720&lines=Building+LLM+%26+RAG+applications;Python+%7C+Java+%7C+FastAPI+%7C+Spring+Boot;Data+pipelines+on+Databricks+%26+Azure;Building+in+public+%E2%80%94+one+piece+every+day" alt="Typing SVG" /></a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/M.S.%20Computer%20Science-Montclair%20State%20University-2c5364?style=for-the-badge&logo=graduationcap&logoColor=white" />
+<img src="https://img.shields.io/badge/GPA-3.81%2F4.00-2c9cbf?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Based%20in-New%20Jersey%2C%20USA-203a43?style=for-the-badge&logo=googlemaps&logoColor=white" />
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/rajasree-gorrepati"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/RAJASREE-GORREPATI"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=RAJASREE-GORREPATI&label=Profile%20views&color=2c9cbf&style=for-the-badge" />
+
+</div>
 
 ---
 
-## 🔨 Currently building
+## 👩‍💻 About me
+
+I'm a **Software Engineer & AI/ML Engineer** with 2+ years building Java and Python backend services, data pipelines, and LLM/RAG applications. I've shipped microservices handling **1M+ Kafka messages a day**, RAG systems with **40% fewer hallucinations**, and Databricks pipelines with bronze/silver/gold layers — and right now I'm **building in public, one real project piece every day**.
+
+- 🎓 M.S. in Computer Science — Montclair State University (2025)
+- 🤖 Focus: LLMs, RAG, agentic AI, LangChain / LangGraph, MCP
+- ☁️ Cloud: AWS & Azure · Docker · Kubernetes · CI/CD
+- 🔭 Currently: a new feature shipped daily, live on Vercel
+- 💼 Open to **Software Engineer** and **AI/ML Engineer** roles
+
+---
+
+## 🔨 Currently building in public
+
+<div align="center">
 
 ### 📋 [Job Application Tracker](https://github.com/RAJASREE-GORREPATI/job-application-tracker)
-A full-stack Flask app to track job applications — add, edit, search, and filter applications by status, with a stats dashboard and login/signup on the way. Built one tested piece per day, deployed live.
 
-**🚀 Live demo:** https://job-application-tracker-brown-two.vercel.app
-**Stack:** Python · Flask · SQLAlchemy · SQLite · Vercel
+*A full-stack Flask app to track job applications — add, edit, search, and filter by status,
+with a stats dashboard and login/signup on the way. One tested piece per day.*
+
+<a href="https://job-application-tracker-brown-two.vercel.app"><img src="https://img.shields.io/badge/🚀_Live_Demo-Try_it_now-2c9cbf?style=for-the-badge" /></a>
+<a href="https://github.com/RAJASREE-GORREPATI/job-application-tracker"><img src="https://img.shields.io/badge/💻_Source_Code-View_repo-203a43?style=for-the-badge" /></a>
+
+`Python` · `Flask` · `SQLAlchemy` · `SQLite` · `Pytest` · `Vercel`
+
+</div>
 
 ---
 
 ## 🌟 Selected projects
 
-- **Ayurveda Prakriti Assistant** — full-stack React 19 + Vite app with a 35-question dosha quiz, PDF export, and an AI chat coach behind a Cloudflare Worker.
-- **Document Retrieval RAG Platform** — LLM-powered document search with OCR, reranking, 200ms P95 response time, and automated hallucination scoring.
-- **Buy or Wait?** — AI agent that advises whether to buy now or wait. Top 13% at the HackerRank Orchestrate hackathon.
-- **Product Ranking and Recommendation Platform** — e-commerce recommender with XGBoost ranking, evaluated on Recall@K and NDCG@K. Python · FastAPI · PostgreSQL.
+| Project | What it does | Highlights |
+|---|---|---|
+| 🪷 **Ayurveda Prakriti Assistant** | Full-stack wellness app with AI chat coach | React 19 · Vite · 35-question dosha quiz · PDF export · Cloudflare Worker |
+| 🔍 **Document Retrieval RAG Platform** | LLM-powered document search | OCR · reranking · 200ms P95 · hallucination scoring · live accuracy dashboards |
+| 🛒 **Buy or Wait?** | AI agent advising buy-now vs wait | 🏆 Top 13% — HackerRank Orchestrate hackathon |
+| 🎯 **Product Ranking & Recommendation** | E-commerce recommender | XGBoost ranking · cold-start handling · Recall@K / NDCG@K · FastAPI · PostgreSQL |
 
 ---
 
 ## 🛠️ Tech stack
 
-**Languages:** Python · Java · SQL · JavaScript · C++
-**Frameworks & APIs:** Spring Boot · FastAPI · Flask · React · Kafka · PySpark · LangChain · LangGraph · MCP
-**AI & ML:** LLMs · RAG · Agentic AI · Prompt Engineering · PyTorch · MLflow · Claude/OpenAI APIs
-**Data:** PostgreSQL · MySQL · MongoDB · Neo4j · Snowflake · Databricks · Delta Lake · Pinecone · ETL
-**Cloud & DevOps:** AWS · Azure · Docker · Kubernetes · Jenkins · GitHub Actions · Terraform · CI/CD
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,js,cpp,spring,fastapi,flask,react,kafka,pytorch,postgres,mysql,mongodb,aws,azure,docker,kubernetes,jenkins,githubactions,terraform,git,linux&perline=12" />
+
+<br/><br/>
+
+**AI & ML** — LLMs · RAG · Agentic AI · LangChain · LangGraph · MCP · Prompt Engineering · MLflow · Claude/OpenAI APIs
+**Data** — Databricks · PySpark · Snowflake · Delta Lake · Pinecone · Neo4j · ETL
+**APIs** — REST · Microservices
+
+</div>
 
 ---
 
-## 🎓 Education & certifications
+## 📊 GitHub activity
 
-- **M.S. Computer Science** — Montclair State University, 2025
-- Databricks: AI Agents · Building Single-Agent Applications · Building Retrieval Agents
-- Anthropic Academy · IBM AI Developer
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=RAJASREE-GORREPATI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RAJASREE-GORREPATI&theme=tokyonight&hide_border=true&background=0d1117" height="165" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAJASREE-GORREPATI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+
+</div>
 
 ---
 
-## 📫 Connect
+## 🎓 Certifications
 
-- LinkedIn: [linkedin.com/in/rajasree-gorrepati](https://linkedin.com/in/rajasree-gorrepati)
-- GitHub: [@RAJASREE-GORREPATI](https://github.com/RAJASREE-GORREPATI)
+<div align="center">
 
-*Open to Software Engineer and AI/ML Engineer roles.*
+<img src="https://img.shields.io/badge/Databricks-AI%20Agents-FF3621?style=flat-square&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Databricks-Single--Agent%20Applications-FF3621?style=flat-square&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Databricks-Retrieval%20Agents-FF3621?style=flat-square&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Anthropic-Academy-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/IBM-AI%20Developer-052FAD?style=flat-square&logo=ibm&logoColor=white" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Let's build something intelligent
+
+<a href="https://linkedin.com/in/rajasree-gorrepati"><img src="https://img.shields.io/badge/LinkedIn-rajasree--gorrepati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
+
+</div>
