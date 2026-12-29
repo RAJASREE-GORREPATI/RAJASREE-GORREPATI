@@ -88,6 +88,14 @@ with a stats dashboard and login/signup on the way. One tested piece per day.*
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAJASREE-GORREPATI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RAJASREE-GORREPATI&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=2c9cbf&line=2c9cbf&point=ffffff" width="95%" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=RAJASREE-GORREPATI&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+
 </div>
 
 ---
