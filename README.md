@@ -166,20 +166,20 @@ Now  ──▶ Building in public 🚀 one tested feature every day, deployed li
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RAJASREE-GORREPATI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
+<img src="https://github-stats-extended.vercel.app/api?username=RAJASREE-GORREPATI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=RAJASREE-GORREPATI&theme=tokyonight&hide_border=true&background=0d1117" height="165" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAJASREE-GORREPATI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RAJASREE-GORREPATI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RAJASREE-GORREPATI&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=2c9cbf&line=2c9cbf&point=ffffff" width="95%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RAJASREE-GORREPATI&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=2c9cbf&line=2c9cbf&point=ffffff" width="95%" />
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=RAJASREE-GORREPATI&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+<img src="https://github-trophies.vercel.app/?username=RAJASREE-GORREPATI&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
 
 </div>
 
